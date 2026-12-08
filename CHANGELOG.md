@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of OpenEI (with its trademark notice)
@@ -42,6 +44,7 @@ the notes of the version's GitHub Release.
   structures stored as flags); the status names contracts with an unreadable
   label, draft tariffs and an unknown fixed charge unit; CI jobs time out.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-openei-urdb/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-openei-urdb/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-openei-urdb/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-openei-urdb/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-openei-urdb/releases/tag/v0.1.1
