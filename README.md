@@ -20,6 +20,8 @@ Reports are welcome.
 - Changes: [CHANGELOG.md](CHANGELOG.md). Open points: [TODO.md](TODO.md).
 - Security: [SECURITY.md](SECURITY.md).
 
+OpenEI and its logo are trademarks of Alliance for Sustainable Energy, LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Alliance for Sustainable Energy, LLC.
+
 ## How it works
 
 - `type: provider`, no device: seven templates (`urdb-eastern`, `-central`,

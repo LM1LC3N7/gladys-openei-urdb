@@ -18,6 +18,8 @@ SDK, and in a Gladys 5.3 sandbox in Docker (a contract created on the E-TOU-C
 tariff, its current price read); never tested with a real Gladys at home, on a
 real meter and a real bill.
 
+OpenEI and its logo are trademarks of Alliance for Sustainable Energy, LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Alliance for Sustainable Energy, LLC.
+
 ## Setup
 
 1. Get a free API key on the OpenEI sign-up page

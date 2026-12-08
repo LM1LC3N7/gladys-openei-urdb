@@ -44,6 +44,8 @@
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo from the skin of https://openei.org/ (openei_logo.svg); https://openei.org/wiki/OpenEI:Marketing invites using the OpenEI logo for attribution; Alliance for Sustainable Energy, LLC read in https://openei.org/wiki/OpenEI:General_disclaimer (Terms of Use).
+
 - Version 0.1.0 set by hand (package.json, lock, manifest, `docker_image`). The
   code reads its version (User-Agent) from package.json at start.
 - SDK `^0.16.0` (the latest published on the registry on 2026-11-11). No other

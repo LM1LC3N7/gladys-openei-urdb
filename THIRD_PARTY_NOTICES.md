@@ -24,3 +24,7 @@ the search answer, under the same CC0 dedication.
 No code of OpenEI, NREL or of any URDB client was used: the parser and the
 pricing (`src/tariff.js`, `src/pricing.js`) are written in JavaScript from the
 API documentation and the records themselves.
+
+## Trademarks
+
+OpenEI and its logo are trademarks of Alliance for Sustainable Energy, LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Alliance for Sustainable Energy, LLC.

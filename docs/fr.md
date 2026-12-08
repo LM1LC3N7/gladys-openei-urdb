@@ -19,6 +19,8 @@ et dans un Gladys 5.3 de test sous Docker (un contrat créé sur le tarif
 E-TOU-C, son prix actuel lu) ; jamais testée avec un vrai Gladys à la maison,
 sur un vrai compteur et une vraie facture.
 
+OpenEI et son logo sont des marques d'Alliance for Sustainable Energy, LLC. Cette intégration est non officielle, sans lien avec Alliance for Sustainable Energy, LLC ni approuvée par Alliance for Sustainable Energy, LLC.
+
 ## Mise en route
 
 1. Demandez une clé d’API gratuite sur la page d’inscription d’OpenEI
